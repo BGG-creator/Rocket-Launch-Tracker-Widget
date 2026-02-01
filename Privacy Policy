@@ -1,0 +1,73 @@
+# Privacy Policy
+
+**Last Updated: February 1, 2026**
+
+This privacy policy applies to the Rocket Launch Tracker Widget mobile application (the "App") developed by Axbridge (the "Developer").
+
+## Our Approach to Privacy
+
+Rocket Launch Tracker Widget is designed with privacy as a priority. The App displays publicly available rocket launch schedule information directly on your device through home screen widgets.
+
+## Information We Collect
+
+**We do not collect, store, or transmit any personal information or usage data from your device.**
+
+The App functions entirely on your device and does not collect:
+
+- Personal information (name, email, phone number, etc.)
+- Location data
+- Device identifiers
+- IP addresses
+- Usage statistics or analytics
+- Any other personal or device data
+
+## How the App Works
+
+The App uses an API key (embedded in the app) to retrieve publicly available rocket launch schedules from third-party data sources. This data is:
+
+- Fetched directly by your device
+- Displayed in the App and home screen widgets
+- Not stored or transmitted to our servers (we don't have servers)
+- Publicly available information about upcoming space launches
+
+## Third-Party Services
+
+The App retrieves launch schedule data from third-party APIs. When your device requests this data:
+
+- The third-party API provider may see standard connection information (like IP address) as part of normal internet communication
+- We do not control these third-party services' data practices
+- We recommend reviewing their privacy policies if you have concerns
+
+## Data Storage
+
+All data displayed in the App is:
+
+- Temporarily cached on your device for performance
+- Automatically cleared when you uninstall the App
+- Never transmitted to us or stored on external servers
+
+## Children's Privacy
+
+The App does not collect any information from anyone, including children. It is safe for users of all ages as it simply displays publicly available space launch information.
+
+## Security
+
+Since we don't collect or store any user data, there is no personal information at risk. The App functions entirely on your device.
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Since we don't collect user information, we have no way to notify users directly of changes.
+
+## Contact Us
+
+If you have questions about this Privacy Policy, please contact us at:
+
+**Email**: axbridge.sup@gmail.com
+
+## Your Consent
+
+By using the App, you acknowledge that we do not collect personal information as described in this Privacy Policy.
+
+---
+
+*Rocket Launch Tracker Widget by Axbridge - A privacy-focused app for space launch enthusiasts.*
